@@ -1,0 +1,16 @@
+.cvet{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px;
+}
+
+.hd{
+    background: #d3e4f8;
+    color: #07529c;
+    border-left: 5px solid #1a7ced;
+}
+
+button{
+    cursor: pointer;
+}
